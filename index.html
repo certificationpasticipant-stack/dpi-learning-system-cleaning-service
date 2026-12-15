@@ -203,6 +203,9 @@ footer{border-top:1px solid #dce6f2;background:#fff;color:#62748a}
 
 button:disabled{opacity:.45;cursor:not-allowed}
 
+/* Tutorial callout */
+.tutorial-callout{margin:0 0 16px;padding:16px 18px;border:2px solid #c62828;border-radius:14px;background:#fff3f3;text-align:center;color:#b42318;font-weight:800;font-size:clamp(18px,2.6vw,25px);line-height:1.3;letter-spacing:.2px}
+@media(max-width:520px){.tutorial-callout{font-size:18px;padding:14px 12px;margin-bottom:14px}}
 /* Home tutorial video */
 .tutorial-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin:20px 0 28px;box-shadow:0 8px 22px #183d770d}
 .tutorial-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
@@ -224,6 +227,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 <section id="home" class="page active">
  <div class="hero"><div class="series-tag">SERIES FOR CLEANING SERVICE</div><div class="welcome"><div><div class="kicker">Learning • Growing • Excellence</div><div class="hello">PORTAL PEMBELAJARAN KARYAWAN</div><h1>Selamat Datang di<br>DPI Learning System</h1><p>Ruang pembelajaran untuk meningkatkan pengetahuan dan keterampilan Cleaning Service PT Dana Purna Investama.</p><button class="btn light" onclick="showPage('catalog')">Jelajahi Pelatihan&nbsp; →</button></div></div></div>
  <section class="tutorial-card" aria-labelledby="tutorialTitle">
+  <div class="tutorial-callout">YUK, KENALI CARA BELAJAR DI DPI LEARNING SYSTEM!</div>
   <div class="tutorial-head"><div class="tutorial-icon" aria-hidden="true">▶</div><div><h2 id="tutorialTitle">Panduan Penggunaan LMS</h2><span class="tag">Video Tutorial Peserta</span></div></div>
   <p>Sebelum memulai pelatihan, tonton panduan singkat berikut untuk mengetahui cara menggunakan DPI Learning System, mengikuti tahapan belajar, mengisi tes, absensi, dan evaluasi.</p>
   <div class="tutorial-player"><iframe src="https://www.youtube.com/embed/jEm4fvNzR9I" title="Tutorial Penggunaan DPI Learning System" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
