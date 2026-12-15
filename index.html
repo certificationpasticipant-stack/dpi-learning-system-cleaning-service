@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DPI Learning — Demo</title>
+<title>DPI Learning System – Series For Cleaning Service</title>
 <style>
 :root{--blue:#2457a6;--blue2:#123c7a;--orange:#f28a24;--ink:#17243b;--muted:#64748b;--line:#e5eaf2;--bg:#f4f7fb;--white:#fff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink)}
@@ -202,6 +202,18 @@ footer{border-top:1px solid #dce6f2;background:#fff;color:#62748a}
 }
 
 button:disabled{opacity:.45;cursor:not-allowed}
+
+/* Home tutorial video */
+.tutorial-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin:20px 0 28px;box-shadow:0 8px 22px #183d770d}
+.tutorial-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.tutorial-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#fff2e4;color:var(--orange);font-size:22px;flex:0 0 auto}
+.tutorial-card h2{margin:0;font-size:21px;color:var(--blue2)}
+.tutorial-card p{color:var(--muted);line-height:1.6;margin:8px 0 16px}
+.tutorial-player{width:min(100%,360px);aspect-ratio:9/16;margin:0 auto;background:#101828;border-radius:14px;overflow:hidden;box-shadow:0 8px 20px #10284b22}
+.tutorial-player iframe{width:100%;height:100%;border:0;display:block}
+.tutorial-fallback{text-align:center;margin-top:14px;font-size:13px}
+.tutorial-fallback a{color:var(--blue);font-weight:700}
+@media(max-width:520px){.tutorial-card{padding:16px;margin:16px 0 22px}.tutorial-card h2{font-size:18px}.tutorial-player{width:min(100%,310px)}}
 </style></head>
 <body>
 <header class="top"><div class="topin">
@@ -211,6 +223,12 @@ button:disabled{opacity:.45;cursor:not-allowed}
 <main>
 <section id="home" class="page active">
  <div class="hero"><div class="series-tag">SERIES FOR CLEANING SERVICE</div><div class="welcome"><div><div class="kicker">Learning • Growing • Excellence</div><div class="hello">PORTAL PEMBELAJARAN KARYAWAN</div><h1>Selamat Datang di<br>DPI Learning System</h1><p>Ruang pembelajaran untuk meningkatkan pengetahuan dan keterampilan Cleaning Service PT Dana Purna Investama.</p><button class="btn light" onclick="showPage('catalog')">Jelajahi Pelatihan&nbsp; →</button></div></div></div>
+ <section class="tutorial-card" aria-labelledby="tutorialTitle">
+  <div class="tutorial-head"><div class="tutorial-icon" aria-hidden="true">▶</div><div><h2 id="tutorialTitle">Panduan Penggunaan LMS</h2><span class="tag">Video Tutorial Peserta</span></div></div>
+  <p>Sebelum memulai pelatihan, tonton panduan singkat berikut untuk mengetahui cara menggunakan DPI Learning System, mengikuti tahapan belajar, mengisi tes, absensi, dan evaluasi.</p>
+  <div class="tutorial-player"><iframe src="https://www.youtube.com/embed/jEm4fvNzR9I" title="Tutorial Penggunaan DPI Learning System" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+  <div class="tutorial-fallback">Jika video tidak dapat diputar di dalam LMS, <a href="https://youtu.be/jEm4fvNzR9I" target="_blank" rel="noopener">tonton langsung di YouTube</a>.</div>
+ </section>
  <div class="sectionhead"><div><h2>Rekomendasi Pelatihan</h2><p>Pilih program untuk mulai belajar.</p></div><button class="ghost" onclick="showPage('catalog')">Lihat semua →</button></div>
  <div class="grid" id="homeCourses"></div>
 </section>
